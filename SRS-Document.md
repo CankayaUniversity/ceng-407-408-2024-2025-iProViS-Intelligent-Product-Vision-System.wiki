@@ -452,7 +452,8 @@ ratings.
 
 -If no discounts are available, the app informs the user that there are no current offers.
 
-![12312](https://github.com/user-attachments/assets/7ef7db39-7919-42fc-a66d-2a2875fe5d89)
+![1818](https://github.com/user-attachments/assets/130a56b8-2d45-42a2-a16d-1d5a5aefbef8)
+
 
 
 ### 3.2.9 Handling Unrecognized Products Use Case
@@ -477,7 +478,8 @@ Postconditions: The user is given an alternative method to find the product info
 
 -If manual search options fail, the app offers a "Help" feature.
 
-![12312312](https://github.com/user-attachments/assets/a5111adf-83a5-4f3a-9f28-7cfba3744da7)
+![19199](https://github.com/user-attachments/assets/167ee39b-6866-4f3e-9d4f-f97ad9b41f04)
+
 
 
 ## 3.3 Performance Requirements
