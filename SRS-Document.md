@@ -217,9 +217,9 @@ multilingual features effectively.
 *JSON or CSV formats should be employed for data exchange between the mobile app and the server.
 
 ## 3.2 Functional Requirements
-### 3.2.1 Login/Register Feature
+### 3.2.1 Login/Register Use Case
 
-**Primary Actor:** Shopper/Customer
+**Primary Actor:** Customer
 
 **Goal:** Allow users to log into their account or create a new one for personalized features.
 
@@ -256,11 +256,12 @@ Apple ID).
 - Skip Login: Users can skip the login and use the app in limited mode, with an option to log
 in for a personalized experience.
 
-<img width="801" alt="Ekran Resmi 2024-12-06 20 27 48" src="https://github.com/user-attachments/assets/b4fab924-8ed7-4451-b9ff-7e1ced5fb56f">
+![1](https://github.com/user-attachments/assets/d777ecf1-eec2-4490-b8af-568545f29f25)
 
-### 3.2.2 Capture Product Photo for Information Retrieval
 
-**Primary Actor:** Shopper/Customer
+### 3.2.2 Capture Product Photo for Information Retrieval Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** Capture a product photo to retrieve detailed information.
 
@@ -292,11 +293,12 @@ comparisons, recyclability, and multilingual options.
 -If the product cannot be recognized, the app notifies the user and offers manual entry or
 retry options.
 
-<img width="827" alt="Ekran Resmi 2024-12-06 20 31 13" src="https://github.com/user-attachments/assets/22027db5-bcbb-4fb4-b9cd-e6ece546c64f">
+![2](https://github.com/user-attachments/assets/f536854b-a532-4226-afe7-1d528012433b)
 
-### 3.2.3 Price and Stock Availability Display
 
-**Primary Actor:** Shopper/Customer
+### 3.2.3 Price and Stock Availability Display Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** View price and stock status for a product.
 
@@ -317,12 +319,13 @@ retry options.
 -If the price or stock is unavailable, the app notifies the user and suggests alternatives or
 offers to notify them when the product is back in stock.
 
-<img width="595" alt="Ekran Resmi 2024-12-06 20 33 26" src="https://github.com/user-attachments/assets/7f5e2dd5-2785-4cd9-b7cb-88bb2ffc4de0">
+![3](https://github.com/user-attachments/assets/b28807d5-412b-40cd-9ff8-63d80465a337)
 
 
-### 3.2.4 Price Comparison Feature
 
-**Primary Actor:** Shopper/Customer
+### 3.2.4 Price Comparison Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** Compare prices for the product across different retailers.
 
@@ -343,11 +346,12 @@ offers to notify them when the product is back in stock.
 -If no comparison is available, the app notifies the user and offers an option for manual
 search.
 
-<img width="554" alt="Ekran Resmi 2024-12-06 20 35 45" src="https://github.com/user-attachments/assets/caac5bd5-8a12-430c-ab8a-f04186c5c419">
+![4](https://github.com/user-attachments/assets/dc8b913b-6448-492f-bde5-0f505d428b8f)
 
-### 3.2.5 Recyclability Information Display
 
-**Primary Actor:** Shopper/Customer
+### 3.2.5 Recyclability Information Display Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** Display recyclability information about the product.
 
@@ -369,11 +373,12 @@ Recyclable," or "Check local guidelines").
 -If recyclability data is unavailable, the app prompts the user to check the packaging or
 contact the manufacturer for further information.
 
-<img width="544" alt="Ekran Resmi 2024-12-06 20 38 06" src="https://github.com/user-attachments/assets/862334f4-6524-47aa-96a0-5e4afb041c1f">
+![5](https://github.com/user-attachments/assets/d86de8c4-feef-40d9-a246-134dc5704790)
 
-### 3.2.6 Multilingual Support for Product Information
 
-**Primary Actor:** Shopper/Customer
+### 3.2.6 Multilingual Support for Product Information Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** View product information in the user’s preferred language.
 
@@ -395,11 +400,12 @@ switch to another language.
 -If the selected language is unavailable, the app informs the user or provides a translation
 tool.
 
-<img width="577" alt="Ekran Resmi 2024-12-06 20 39 39" src="https://github.com/user-attachments/assets/4feb46c3-67cf-41d9-bcdd-e473d78321ae">
+![6](https://github.com/user-attachments/assets/0185093c-efd6-4561-9907-e74197edda7c)
 
-### 3.2.7 Feedback and Additional Product Information
 
-**Primary Actor:** Shopper/Customer
+### 3.2.7 Feedback and Additional Product Information Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** Access additional information, such as reviews and ratings.
 
@@ -421,11 +427,12 @@ ratings.
 -If reviews or ratings are unavailable, the app notifies the user and suggests similar products.
 
 
-<img width="575" alt="Ekran Resmi 2024-12-06 20 41 32" src="https://github.com/user-attachments/assets/00e44bf4-d4dd-4ce0-bbf1-fb9ce885cb86">
+![12](https://github.com/user-attachments/assets/218953a2-ccce-4409-905e-05385ed901f7)
 
-### 3.2.8 Notification of New Deals or Discounts
 
-**Primary Actor:** Shopper/Customer
+### 3.2.8 Notification of New Deals or Discounts Use Case
+
+**Primary Actor:** Customer
 
 **Goal:** Receive notifications about available deals or discounts.
 
@@ -445,11 +452,12 @@ ratings.
 
 -If no discounts are available, the app informs the user that there are no current offers.
 
-<img width="602" alt="Ekran Resmi 2024-12-06 20 43 08" src="https://github.com/user-attachments/assets/74852352-4adf-4e5c-b5d4-cd540967dd19">
+![12312](https://github.com/user-attachments/assets/7ef7db39-7919-42fc-a66d-2a2875fe5d89)
 
-### 3.2.9 Handling Unrecognized Products
 
-Primary Actor: Shopper/Customer
+### 3.2.9 Handling Unrecognized Products Use Case
+
+Primary Actor: Customer
 
 Goal: Assist users when the app fails to recognize a product.
 
@@ -469,7 +477,8 @@ Postconditions: The user is given an alternative method to find the product info
 
 -If manual search options fail, the app offers a "Help" feature.
 
-<img width="643" alt="Ekran Resmi 2024-12-06 20 45 05" src="https://github.com/user-attachments/assets/e17359ea-d45e-4f19-b851-5d4af5c30057">
+![12312312](https://github.com/user-attachments/assets/a5111adf-83a5-4f3a-9f28-7cfba3744da7)
+
 
 ## 3.3 Performance Requirements
 
