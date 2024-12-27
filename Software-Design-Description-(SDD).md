@@ -424,6 +424,8 @@ Option for social login via Google, Facebook or Github.
 [3] Chen, S., Liu, D., Pu, Y., & Zhong, Y. (2022). Advances in deep learning-based image recognition of product packaging. Image and Vision Computing, 128, 1045
 
 
+Our Official SDD : [SDD.docx](https://github.com/user-attachments/files/18262759/SDD.docx)
+
 
 
 
