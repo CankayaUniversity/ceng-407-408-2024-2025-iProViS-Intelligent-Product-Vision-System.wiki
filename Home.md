@@ -14,6 +14,7 @@ This project aims to recognize products in retail sectors such as supermarkets, 
 [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Software-Design-Description-(SDD))
 
 [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Web-Page)
+
 [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Report)
 
 <br>
