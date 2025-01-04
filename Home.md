@@ -1,18 +1,19 @@
-<table border="1">
-    <thead>
-        <tr>
-            <th>Advisor </th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Gül Tokdemir</td>
-        </tr>
-        <tr>
-            <td>Sezer Uğuz</td>
-        </tr>
-    </tbody>
-</table>
+### Project Description
+<p>
+This project aims to recognize products in retail sectors such as supermarkets, clothing, food, electronics, and others using computer vision technology instead of barcodes or QR codes. The system is designed to develop a mobile application that allows users to access product price information, compare prices across different stores, obtain product content information with multilingual support, and gain detailed insights about products.
+</p>
+
+### Documents
+
+[Project Work Plan (PWP)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Work-Plan-(PWP))
+
+[Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Literature-Review-(LR))
+
+[SRS Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/SRS-Document)
+
+[Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Software-Design-Description-(SDD))
+
+[Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Web-Page)
 
 <br>
 <table border="1">
@@ -41,3 +42,10 @@
     </tr>
   </tbody>
 </table>
+
+### Advisor
+
+* Doç. Dr. Gül TOKDEMİR
+
+* Arş. Gör. Sezer UĞUZ
+
