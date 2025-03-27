@@ -6,6 +6,8 @@ This project aims to recognize products in retail sectors such as supermarkets, 
 ### Documents
 [Project Work Plan (PWP) - 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Work-Plan-(PWP)-%E2%80%90-408)
 
+[Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Test-Plan-Document)
+
 [Project Work Plan (PWP)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Work-Plan-(PWP))
 
 [Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Literature-Review-(LR))
