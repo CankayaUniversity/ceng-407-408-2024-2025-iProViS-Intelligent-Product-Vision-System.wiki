@@ -1,7 +1,7 @@
-# iProViS User Manual
+## iProViS User Manual
 
 Welcome to the official user manual for **iProViS (Intelligent Product Vision System)**.  
-This mobile application allows users to capture product images, detect the product automatically using AI, and retrieve its pricing and ingredient information from an integrated database.
+This mobile application allows users to capture product images, detect the product automatically using ML, and retrieve its pricing and ingredient information from an integrated database.
 
 ---
 
@@ -23,7 +23,7 @@ This mobile application allows users to capture product images, detect the produ
 
 ## Getting Started
 
-**iProViS** is a cross-platform Flutter-based mobile application. It uses a local machine learning model to detect products and connects to a MongoDB Atlas database for real-time information retrieval.
+**iProViS** is a Flutter-based mobile application. It uses a local machine learning model to detect products and connects to a MongoDB Atlas database for real-time information retrieval.
 
 Supported platforms:
 - Android 8.0 and above
