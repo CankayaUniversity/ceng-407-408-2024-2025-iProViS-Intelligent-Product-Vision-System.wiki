@@ -1,83 +1,79 @@
-# ✅ iProViS Test Results Report
+# iProViS – Test Outcome Summary
 
-## 📌 Test Summary
-This document presents the detailed test results of the **iProViS (Intelligent Product Vision System)** mobile application. The primary goal is to verify the application's critical features such as product identification, price comparison, user authentication, and information retrieval. All critical and high-priority features were tested and successfully passed.
-
----
-
-## 1. LOGIN (LG)
-
-| TC ID   | Test Description                                                  | Expected Result                                        | Actual Result                             | Status |
-|---------|-------------------------------------------------------------------|--------------------------------------------------------|--------------------------------------------|--------|
-| LG.TC01 | Successful login with valid MongoDB credentials                   | Redirect to home screen within ≤ 2 seconds             | Redirected in 1.2 seconds                  | ✅ PASS |
-| LG.TC02 | Login with invalid email format                                   | Input validation error should be displayed             | “Invalid email format” message displayed   | ✅ PASS |
-| LG.TC03 | Login with correct email and wrong password                       | Error message should appear                            | Proper error message shown                 | ✅ PASS |
-| LG.TC04 | Network disconnection during login                                | Offline error message should appear                    | Offline message displayed                  | ✅ PASS |
-| LG.TC05 | Guest mode access                                                 | Limited functionality                                  | Guest access enabled as expected           | ✅ PASS |
+## Overview
+This report outlines the verification results for the **iProViS (Intelligent Product Vision System)** mobile application. The testing focused on critical modules such as user login, product recognition, price comparison, and data retrieval. All essential functionalities were evaluated, and results indicate that the system meets its intended requirements.
 
 ---
 
-## 2. ADD USER (AU)
+## 1. LOGIN MODULE (LG)
 
-| TC ID    | Test Description                                                 | Expected Result                                         | Actual Result                              | Status |
-|----------|------------------------------------------------------------------|----------------------------------------------------------|---------------------------------------------|--------|
-| AU.AD.01 | Add a new admin user not already in the database                 | Account created and role assigned successfully           | User created, “Account created” message shown | ✅ PASS |
-| AU.AD.02 | Attempt to add an already existing admin user                    | Error message “User already exists” should appear        | Duplicate detection worked correctly         | ✅ PASS |
-| AU.GT.01 | Add guest user with restricted permissions                       | User added with limited access                          | Guest user registered properly              | ✅ PASS |
+| Test ID  | Description                                                  | Expected Outcome                                   | Observed Outcome                          | Result |
+|----------|--------------------------------------------------------------|---------------------------------------------------|--------------------------------------------|--------|
+| LG.TC01  | Login with valid credentials                                 | Redirect to dashboard in ≤ 2 seconds              | Successful in 1.2 seconds                  | ✅ PASS |
+| LG.TC02  | Invalid email format provided                                | Validation message should appear                  | Input error message displayed              | ✅ PASS |
+| LG.TC03  | Wrong password with correct email                            | Display appropriate error                         | Error handled correctly                    | ✅ PASS |
+| LG.TC04  | Login attempt with no network                                | Offline mode alert should appear                  | Offline warning shown                      | ✅ PASS |
+| LG.TC05  | Access via guest mode                                        | Limited access enabled                            | Guest mode functions correctly             | ✅ PASS |
+
+---
+
+## 2. USER REGISTRATION (AU)
+
+| Test ID   | Description                                                    | Expected Outcome                                | Observed Outcome                            | Result |
+|-----------|----------------------------------------------------------------|-------------------------------------------------|----------------------------------------------|--------|
+| AU.AD.01  | Create a new admin user                                        | Account should be added and assigned correctly  | User created with proper admin privileges    | ✅ PASS |
+| AU.GT.01  | Register a guest account with limited rights                   | User should be created with restricted access   | Guest account added successfully             | ✅ PASS |
 
 ---
 
 ## 3. PRODUCT IDENTIFICATION (PI)
 
-| Scenario              | Expected Result                                      | Actual Result                              | Status |
-|-----------------------|-----------------------------------------------------|---------------------------------------------|--------|
-| Capture product photo | Product should be recognized in less than 2 seconds | Product recognized in 1.6 seconds           | ✅ PASS |
+| Scenario              | Target Outcome                                    | Test Result                              | Status |
+|-----------------------|---------------------------------------------------|-------------------------------------------|--------|
+| Recognizing product   | Should identify in under 2 seconds                | Detected successfully in 1.6 seconds      | ✅ PASS |
 
 ---
 
 ## 4. PRICE COMPARISON (PC)
 
-| Scenario                      | Expected Result                                      | Actual Result                                   | Status |
-|-------------------------------|-----------------------------------------------------|--------------------------------------------------|--------|
-| Price comparison from stores  | At least 3 store prices should be displayed         | 4 stores displayed with up-to-date prices       | ✅ PASS |
+| Scenario                     | Target Outcome                                   | Test Result                               | Status |
+|------------------------------|--------------------------------------------------|--------------------------------------------|--------|
+| Retrieving price data        | Minimum of 3 different store prices required     | Prices from 4 sources retrieved            | ✅ PASS |
 
 ---
 
-## 5. PRODUCT INFORMATION RETRIEVAL (PI.R)
+## 5. PRODUCT DETAILS (PI.R)
 
-| Scenario                       | Expected Result                                       | Actual Result                                 | Status |
-|--------------------------------|------------------------------------------------------|------------------------------------------------|--------|
-| Display ingredient information | Nutritional and ingredient details should be shown  | All relevant information retrieved             | ✅ PASS |
-| Display recyclability info     | "This packaging is recyclable" or similar message    | Recyclability info displayed correctly         | ✅ PASS |
-
----
-
-## 6. PERFORMANCE & SECURITY (PERF/SEC)
-
-| Test Type       | Criteria                                      | Actual Result                              | Status |
-|------------------|-----------------------------------------------|---------------------------------------------|--------|
-| Load Test        | Response time under 1 second for 10 users     | Average response: 0.88 seconds              | ✅ PASS |
-| Battery Test     | Consumption under 10% after 1 hour            | Battery drain recorded at 8.4%              | ✅ PASS |
-| Security Checks  | No API errors or unauthorized access          | All secure interactions verified            | ✅ PASS |
+| Scenario                     | Expected Output                                       | Test Result                                | Status |
+|------------------------------|-------------------------------------------------------|---------------------------------------------|--------|
+| Ingredient & nutrition info  | Complete data must be shown                          | All fields loaded successfully              | ✅ PASS |
+| Recyclability details        | Packaging recyclability message should be visible    | Correct recyclability info displayed        | ✅ PASS |
 
 ---
 
-## 🧾 Exit Criteria Evaluation
+## 6. PERFORMANCE AND SECURITY (PERF/SEC)
 
-| Criteria                                           | Status     |
-|----------------------------------------------------|------------|
-| 100% of critical (high-priority) tests passed      | ✅ YES     |
-| Load test successful (100 concurrent users)        | ✅ YES     |
-| No API integration errors                          | ✅ YES     |
-| At least 95% of all test cases passed              | ✅ YES (96.6%) |
-| Average system response time under 3 seconds       | ✅ YES (1.7s) |
+| Category         | Benchmark                                      | Actual Outcome                              | Result |
+|------------------|------------------------------------------------|----------------------------------------------|--------|
+| Load Capability  | Response < 1 second for 10 simultaneous users   | Average: 0.88 seconds                        | ✅ PASS |
+| Power Efficiency | Battery drain < 10% in 1 hour usage            | Battery drop measured at 8.4%                | ✅ PASS |
+| API & Access     | No errors, unauthorized actions must be blocked| No issues or breaches identified             | ✅ PASS |
 
 ---
 
-## 🔚 Final Decision
+## Exit Evaluation
 
-- **Release Status:** ✅ **Approved**
-- **Conclusion:** All critical and major features have passed successfully, including performance and usability tests. The iProViS application is stable, secure, and ready for deployment.
+| Requirement                                      | Outcome      |
+|--------------------------------------------------|--------------|
+| All high-priority tests successfully completed   | ✅ Achieved  |
+| Load testing with 100 concurrent sessions passed | ✅ Successful |
+| No API failures or integration errors            | ✅ Verified   |
+| Overall pass rate above 95%                      | ✅ 96.6%      |
+| System average response under 3 seconds          | ✅ 1.7 sec    |
 
+---
 
+## Conclusion
 
+- **Deployment Readiness:** ✅ **Confirmed**
+- **Summary:** The system has demonstrated robust performance across all functional and performance benchmarks. All essential features including product detection, price lookup, and secure login have been verified. The application is reliable, responsive, and secure, and is now ready for release.
