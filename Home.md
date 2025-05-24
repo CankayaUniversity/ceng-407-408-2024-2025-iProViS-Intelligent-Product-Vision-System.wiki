@@ -30,6 +30,8 @@ This project aims to recognize products in retail sectors such as supermarkets, 
 
 [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Project-Poster)
 
+[Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-iProViS-Intelligent-Product-Vision-System/wiki/Demo-Video)
+
 <br>
 <table border="1">
   <thead>
